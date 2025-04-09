@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="dom.js" defer></script>
+
+    <title>TRANSFER OPTIONS</title>
+    <style>
+        .main{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            width : 70%;
+            margin  :auto;
+            border : 2px solid black;
+        }
+        .ele{
+            display: flex;
+            flex-direction: column;
+            width : 30%;
+        }
+        .ele button{
+            width : 50px;
+        }
+        
+    </style>
+</head>
+<body>
+
+    <div class="main">
+        <div id="one" class="ele ele-1">
+            <label class="item-1"><input type="checkbox"> Vue</label>
+            <label class="item-2"><input type="checkbox"> Svelte</label>
+            <label class="item-3"><input type="checkbox"> JS</label>
+            <label class="item-4"><input type="checkbox"> HTML</label>
+            <label class="item-5"><input type="checkbox"> CSS</label>
+            <label class="item-6"><input type="checkbox"> TS</label>
+            <label class="item-7"><input type="checkbox"> Angular</label>
+            <label class="item-8"><input type="checkbox"> React</label>
+        </div>
+
+        <div class="ele ele-2">
+            <button id = "fast-backward" value="&lt;&lt;">&lt;&lt;</button>
+            <button id = "backward" value="&lt;">&lt;</button>
+            <button id = "forward" value="&gt;">&gt;</button>
+            <button id="fast-forward" value="&gt;&gt;">&gt;&gt;</button>
+
+        </div>
+
+        <div id="two" class="ele ele-2">
+
+        </div>
+    </div>
+
+</body>
+</html>
